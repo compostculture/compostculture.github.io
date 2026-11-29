@@ -388,6 +388,43 @@ window.CC_AFFILIATE = {
       url: "https://renogy.sjv.io/DWGq4q",
       network: "renogy",
       tag: false
+    },
+    /* ---------- bagged compost (best-bagged-compost) ---------- */
+    "michigan-peat-gm": {
+      name: "Michigan Peat Garden Magic Compost &amp; Manure Blend (40 lb)",
+      url: "https://link.amazon/B01tVW3ae"
+    },
+    "black-kow-35lb": {
+      name: "Black Kow Composted Cow Manure (35 lb)",
+      url: "https://link.amazon/B00lAzITU"
+    },
+    "rm-organics-10lb": {
+      name: "R&amp;M Organics Compost Soil Amendment (10 lb)",
+      url: "https://link.amazon/B02IZyL8D"
+    },
+    "btr-compost-1cf": {
+      name: "Back to the Roots Organic Compost (1 cu ft)",
+      url: "https://link.amazon/B02Gp7pwH"
+    },
+    "espoma-land-sea": {
+      name: "Espoma Organic Land &amp; Sea Gourmet Compost (1 cu ft)",
+      url: "https://link.amazon/B0cTv4maL"
+    },
+    "quoddy-2pack": {
+      name: "Coast of Maine Quoddy Blend Compost (2 x 1 cu ft)",
+      url: "https://link.amazon/B0fVJ9Apn"
+    },
+    "brut-cow-compost": {
+      name: "Brut Organic Cow Compost, OMRI-Listed (1 cu ft)",
+      url: "https://link.amazon/B03kXTK7n"
+    },
+    "ribbon-organics": {
+      name: "Ribbon Organics OMRI Certified Compost (7.9 gal)",
+      url: "https://link.amazon/B0gucWz4Z"
+    },
+    "bushel-peck-pelleted": {
+      name: "Bushel &amp; Peck Pelleted Poultry Manure Compost (2 x 50 lb)",
+      url: "https://link.amazon/B0cZZ2Hcj"
     }
   }
 };

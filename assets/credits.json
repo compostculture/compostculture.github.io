@@ -146,7 +146,7 @@
     },
     {
       "file": "img/finished-compost-screened.jpg",
-      "page": "how-to-know-when-compost-is-ready.html (stage)",
+      "pages": ["how-to-know-when-compost-is-ready.html (stage)", "best-bagged-compost.html (stage)"],
       "title": "Compost after sieving, ready for application",
       "author": "SuSanA Secretariat (photo by Elisabeth von Muench, April 2013)",
       "licence": "CC BY 2.0",
