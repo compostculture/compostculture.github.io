@@ -7,3 +7,6 @@ affiliate-links.md
 # internal article template — never publish (broken orphan live, mirrors affiliate-links.md rule)
 articles/template.html
 assets/tumbler-research.json
+
+# internal AI-panel review archive — never publish
+ai-reviews/
