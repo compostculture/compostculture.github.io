@@ -689,3 +689,10 @@ table caption.tbl-cap {
   .sticky-cta .btn:hover { background: var(--ink-mut); border-color: var(--ink-mut); color: var(--ink); }
   body.has-sticky-cta { padding-bottom: 4.4rem; }
 }
+
+/* quick-picks box (2026-12-02, AI-panel item d) */
+.callout.qp { margin-top: 1.4rem; }
+.qp-list { margin: 0.55rem 0 0; padding-left: 1.15rem; }
+.qp-list li { margin-bottom: 0.4rem; }
+.qp-list a { font-weight: 600; }
+.qp-more { margin: 0.7rem 0 0; }
