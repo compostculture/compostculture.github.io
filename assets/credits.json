@@ -146,7 +146,11 @@
   },
   {
    "file": "img/portable-power-station-deck.jpg",
-   "page": "portable-power-showdown.html (stage)",
+   "pages": [
+    "portable-power-showdown.html (stage)",
+    "best-small-solar-power-stations.html (stage)",
+    "udpower-vs-jackery.html (stage)"
+   ],
    "title": "Goal Zero Yeti 1400 Lithium Portable Power Station with WiFi Battery Pack with MacBook Pro - USB-C Power Delivery Specification (PD spec)",
    "author": "Tony Webster",
    "licence": "CC BY-SA 2.0",
