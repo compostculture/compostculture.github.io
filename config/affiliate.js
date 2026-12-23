@@ -46,9 +46,9 @@ window.CC_AFFILIATE = {
       name: "Handmade 1/2-inch Hardware Cloth Soil Sifter",
       url: "https://link.amazon/B00N14epS"
     },
-    "qutiing-sifter-set": {
-      name: "QUTIING 3-Piece Bucket Top Soil Sifter Set",
-      url: "https://link.amazon/B0ahBHcec"
+    "xicooka-sifter-set": {
+      name: "Xicooka 3-Piece Bucket Top Soil Sifter Set",
+      url: "https://link.amazon/B09o4ewHT"
     },
     "carod-sifter": {
       name: "CAROD 40W Motorized Soil Sifter 39x19.5",
